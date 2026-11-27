@@ -1,12 +1,17 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.92",
-  "updated_at": "2026-11-27T21:47:38.195Z",
+  "updated_at": "2026-11-27T22:01:47.143Z",
   "mods": [
     {
       "nombre": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
       "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
       "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702"
+    },
+    {
+      "nombre": "sodium-neoforge-0.8.14-beta.2+mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/sodium-neoforge-0.8.14-beta.2%2Bmc1.21.1.jar",
+      "sha256": "8d0ab05f32963073c0e128281af574eecaedf990429f8aaab9268b983ca2be6c"
     }
   ],
   "resourcepacks": [],
