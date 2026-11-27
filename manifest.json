@@ -1,7 +1,7 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.92",
-  "updated_at": "2026-11-27T21:39:31.834Z",
+  "updated_at": "2026-11-27T21:41:10.124Z",
   "mods": [
     {
       "nombre": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -16,5 +16,5 @@
   ],
   "resourcepacks": [],
   "shaderpacks": [],
-  "changelog": "hola muchachos!!"
+  "changelog": ""
 }
