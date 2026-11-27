@@ -1,12 +1,17 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.92",
-  "updated_at": "2026-11-27T21:26:14.892Z",
+  "updated_at": "2026-11-27T21:28:48.746Z",
   "mods": [
     {
       "nombre": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
       "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
       "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702"
+    },
+    {
+      "nombre": "create-1.21.1-6.0.10.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/create-1.21.1-6.0.10.jar",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
     }
   ],
   "resourcepacks": [],
