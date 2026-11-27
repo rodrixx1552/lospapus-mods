@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LosPapus Mods — Panel Admin</title>
+  <title>LPL Craft — Panel Admin</title>
   <style>
     :root {
-      --bg: #121216;
-      --card: #1c1d24;
-      --input: #272932;
-      --border: #323542;
-      --text: #e4e6eb;
+      --bg: #111018;
+      --card: #191824;
+      --input: #222030;
+      --border: #2c293d;
+      --text: #f3f4f6;
       --muted: #9ca3af;
-      --accent: #5865f2;
-      --accent-hover: #4752c4;
-      --success: #3ba55d;
-      --danger: #ed4245;
-      --danger-hover: #c53033;
+      --accent: #8b5cf6;
+      --accent-hover: #7c3aed;
+      --success: #22c55e;
+      --danger: #ef4444;
+      --danger-hover: #dc2626;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -30,7 +30,7 @@
       justify-content: center;
     }
 
-    .container { width: 100%; max-width: 820px; }
+    .container { width: 100%; max-width: 880px; }
 
     header {
       display: flex;
@@ -41,13 +41,13 @@
       gap: 12px;
     }
 
-    h1 { font-size: 1.5rem; font-weight: 700; }
+    h1 { font-size: 1.55rem; font-weight: 700; }
     .subtitle { color: var(--muted); font-size: 0.9rem; margin-top: 3px; }
 
     .card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 14px;
       padding: 20px;
       margin-bottom: 18px;
     }
@@ -59,6 +59,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
     }
 
     .grid {
@@ -70,24 +72,25 @@
 
     label { display: block; font-size: 0.82rem; color: var(--muted); margin-bottom: 5px; }
 
-    input[type="text"], input[type="password"] {
+    input[type="text"], input[type="password"], textarea {
       width: 100%;
       background: var(--input);
       border: 1px solid var(--border);
       color: var(--text);
-      padding: 9px 11px;
-      border-radius: 6px;
+      padding: 9px 12px;
+      border-radius: 8px;
       font-size: 0.92rem;
       outline: none;
+      font-family: inherit;
     }
-    input:focus { border-color: var(--accent); }
+    input:focus, textarea:focus { border-color: var(--accent); }
 
     .btn {
       background: var(--accent);
       color: #fff;
       border: none;
       padding: 9px 16px;
-      border-radius: 6px;
+      border-radius: 8px;
       font-weight: 600;
       font-size: 0.9rem;
       cursor: pointer;
@@ -100,25 +103,44 @@
     .btn-danger { background: var(--danger); padding: 6px 11px; font-size: 0.82rem; }
     .btn-danger:hover { background: var(--danger-hover); }
 
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 9px 16px;
+      border-radius: 99px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
     .dropzone {
       border: 2px dashed var(--border);
-      border-radius: 10px;
-      padding: 36px 20px;
+      border-radius: 12px;
+      padding: 32px 20px;
       text-align: center;
       cursor: pointer;
       transition: border-color 0.2s, background 0.2s;
-      background: rgba(39, 41, 50, 0.35);
+      background: rgba(34, 32, 48, 0.45);
     }
     .dropzone.dragover {
       border-color: var(--accent);
-      background: rgba(88, 101, 242, 0.12);
+      background: rgba(139, 92, 246, 0.14);
     }
-    .dropzone p { color: var(--muted); font-size: 0.92rem; margin-top: 6px; }
+    .dropzone p { color: var(--muted); font-size: 0.9rem; margin-top: 6px; }
 
-    .progress-wrap {
-      margin-top: 14px;
-      display: none;
-    }
+    .progress-wrap { margin-top: 14px; display: none; }
     .progress-bar-bg {
       width: 100%;
       height: 8px;
@@ -132,6 +154,46 @@
       width: 0%;
       background: var(--success);
       transition: width 0.2s;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .search-results {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 320px;
+      overflow-y: auto;
+    }
+    .mr-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--input);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .mr-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      object-fit: cover;
+      background: var(--card);
+      flex-shrink: 0;
+    }
+    .mr-info { flex: 1; min-width: 0; }
+    .mr-title { font-weight: 600; font-size: 0.94rem; }
+    .mr-desc {
+      font-size: 0.8rem;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 2px;
     }
 
     .mod-list { list-style: none; }
@@ -150,7 +212,7 @@
     .badge {
       background: var(--input);
       border: 1px solid var(--border);
-      padding: 2px 8px;
+      padding: 3px 10px;
       border-radius: 99px;
       font-size: 0.78rem;
       color: var(--muted);
@@ -164,9 +226,9 @@
       border: 1px solid var(--border);
       border-left: 4px solid var(--accent);
       padding: 12px 16px;
-      border-radius: 8px;
+      border-radius: 10px;
       font-size: 0.9rem;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.45);
       display: none;
       z-index: 999;
     }
@@ -179,19 +241,19 @@
   <div class="container">
     <header>
       <div>
-        <h1>LosPapus Mods Admin</h1>
-        <p class="subtitle">Minecraft 1.21.1 • NeoForge • Sincronización directa con GitHub</p>
+        <h1>LPL Craft — Panel Admin</h1>
+        <p class="subtitle">Minecraft 1.21.1 • NeoForge • Modrinth + Subida directa a GitHub</p>
       </div>
       <button id="logoutBtn" class="btn btn-secondary hidden" onclick="logout()">Desconectar Token</button>
     </header>
 
-    <!-- CONFIG / LOGIN -->
+    <!-- LOGIN GITHUB -->
     <section id="authCard" class="card">
       <div class="card-title">Conectar con GitHub</div>
       <div class="grid">
         <div>
           <label for="ownerInput">Usuario / Organización GitHub</label>
-          <input id="ownerInput" type="text" placeholder="tu-usuario" />
+          <input id="ownerInput" type="text" placeholder="rodrixx1552" />
         </div>
         <div>
           <label for="repoInput">Nombre del Repositorio</label>
@@ -209,15 +271,46 @@
       <button class="btn" onclick="connect()">Guardar y Conectar</button>
     </section>
 
-    <!-- PANEL PRINCIPAL -->
+    <!-- PANEL ADMIN -->
     <section id="adminPanel" class="hidden">
+      <!-- Novedades / Changelog -->
       <div class="card">
         <div class="card-title">
-          <span>Subir Mods (.jar)</span>
+          <span>Novedades del Servidor (se muestran en el Launcher)</span>
           <span class="badge" id="repoBadge"></span>
         </div>
+        <div style="display:flex; gap:10px; align-items:flex-start;">
+          <textarea id="changelogInput" rows="2" placeholder="Ej: Agregamos Create y actualizamos JEI. ¡Nos vemos en el server!"></textarea>
+          <button class="btn" style="white-space:nowrap;" onclick="saveChangelog()">Guardar</button>
+        </div>
+      </div>
+
+      <!-- Pestañas: Mods / Resource Packs / Shader Packs -->
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab('mods', this)">🧩 Mods (.jar)</button>
+        <button class="tab-btn" onclick="switchTab('resourcepacks', this)">🎨 Resource Packs (.zip)</button>
+        <button class="tab-btn" onclick="switchTab('shaderpacks', this)">✨ Shader Packs (.zip)</button>
+      </div>
+
+      <!-- Buscador de Modrinth (solo en pestaña Mods) -->
+      <div id="modrinthCard" class="card">
+        <div class="card-title">
+          <span>Instalar directo desde Modrinth (1.21.1 • NeoForge)</span>
+        </div>
+        <div class="search-row">
+          <input id="mrSearchInput" type="text" placeholder="Buscar mod en Modrinth (ej: JEI, Jade, Create, Sodium)..." onkeydown="if(event.key==='Enter') searchModrinth()" />
+          <button class="btn" onclick="searchModrinth()">Buscar</button>
+        </div>
+        <div id="mrResults" class="search-results"></div>
+      </div>
+
+      <!-- Subida manual Drag & Drop -->
+      <div class="card">
+        <div class="card-title">
+          <span id="uploadTitle">Subir Mods (.jar)</span>
+        </div>
         <div id="dropzone" class="dropzone" onclick="document.getElementById('fileInput').click()">
-          <strong>Arrastra tus archivos .jar aquí</strong>
+          <strong id="dropText">Arrastra tus archivos .jar aquí</strong>
           <p>o haz clic para seleccionarlos. Se calculará el SHA-256 y se actualizará manifest.json automáticamente.</p>
           <input id="fileInput" type="file" accept=".jar" multiple class="hidden" />
         </div>
@@ -227,12 +320,13 @@
         </div>
       </div>
 
+      <!-- Listado activo -->
       <div class="card">
         <div class="card-title">
-          <span>Mods Activos (<span id="modCount">0</span>)</span>
+          <span><span id="listTitle">Mods Activos</span> (<span id="itemCount">0</span>)</span>
           <button class="btn btn-secondary" style="padding:5px 10px;font-size:0.82rem;" onclick="loadManifest()">Recargar</button>
         </div>
-        <ul id="modList" class="mod-list"></ul>
+        <ul id="itemList" class="mod-list"></ul>
       </div>
     </section>
   </div>
@@ -241,11 +335,25 @@
 
   <script>
     const STORAGE_KEY = "lospapus_gh_config";
+    const TAB_META = {
+      mods: { label: "Mods (.jar)", ext: ".jar", folder: "mods", listTitle: "Mods Activos" },
+      resourcepacks: { label: "Resource Packs (.zip)", ext: ".zip", folder: "resourcepacks", listTitle: "Resource Packs Activos" },
+      shaderpacks: { label: "Shader Packs (.zip)", ext: ".zip", folder: "shaderpacks", listTitle: "Shader Packs Activos" },
+    };
+
     let config = null;
-    let currentManifest = { mc_version: "1.21.1", neoforge_version: "21.1.92", updated_at: "", mods: [] };
+    let activeTab = "mods";
+    let currentManifest = {
+      mc_version: "1.21.1",
+      neoforge_version: "21.1.92",
+      changelog: "",
+      updated_at: "",
+      mods: [],
+      resourcepacks: [],
+      shaderpacks: [],
+    };
     let manifestSha = null;
 
-    // Auto-detectar owner/repo si está alojado en GitHub Pages
     (function autoDetect() {
       const host = window.location.hostname;
       if (host.endsWith(".github.io")) {
@@ -279,10 +387,7 @@
       const repo = document.getElementById("repoInput").value.trim();
       const branch = document.getElementById("branchInput").value.trim() || "main";
       const token = document.getElementById("tokenInput").value.trim();
-
-      if (!owner || !repo || !token) {
-        return showToast("Completa usuario, repositorio y token.", "error");
-      }
+      if (!owner || !repo || !token) return showToast("Completa usuario, repositorio y token.", "error");
       config = { owner, repo, branch, token };
       localStorage.setItem(STORAGE_KEY, JSON.stringify(config));
       showAdmin();
@@ -302,6 +407,20 @@
       document.getElementById("adminPanel").classList.remove("hidden");
       document.getElementById("logoutBtn").classList.remove("hidden");
       document.getElementById("repoBadge").textContent = `${config.owner}/${config.repo} (${config.branch})`;
+    }
+
+    function switchTab(tab, btn) {
+      activeTab = tab;
+      document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+
+      const meta = TAB_META[tab];
+      document.getElementById("uploadTitle").textContent = `Subir ${meta.label}`;
+      document.getElementById("dropText").textContent = `Arrastra tus archivos ${meta.ext} aquí`;
+      document.getElementById("fileInput").setAttribute("accept", meta.ext);
+      document.getElementById("listTitle").textContent = meta.listTitle;
+      document.getElementById("modrinthCard").classList.toggle("hidden", tab !== "mods");
+      renderItems();
     }
 
     async function ghFetch(path, options = {}) {
@@ -330,8 +449,7 @@
     }
 
     function utf8ToBase64(str) {
-      const bytes = new TextEncoder().encode(str);
-      return arrayBufferToBase64(bytes.buffer);
+      return arrayBufferToBase64(new TextEncoder().encode(str).buffer);
     }
 
     function base64ToUtf8(b64) {
@@ -343,9 +461,7 @@
 
     async function sha256Hex(buffer) {
       const hash = await crypto.subtle.digest("SHA-256", buffer);
-      return Array.from(new Uint8Array(hash))
-        .map((b) => b.toString(16).padStart(2, "0"))
-        .join("");
+      return Array.from(new Uint8Array(hash)).map((b) => b.toString(16).padStart(2, "0")).join("");
     }
 
     async function loadManifest() {
@@ -354,39 +470,41 @@
         manifestSha = data.sha;
         currentManifest = JSON.parse(base64ToUtf8(data.content));
         if (!Array.isArray(currentManifest.mods)) currentManifest.mods = [];
-        renderMods();
+        if (!Array.isArray(currentManifest.resourcepacks)) currentManifest.resourcepacks = [];
+        if (!Array.isArray(currentManifest.shaderpacks)) currentManifest.shaderpacks = [];
+        document.getElementById("changelogInput").value = currentManifest.changelog || "";
+        renderItems();
       } catch (e) {
         if (e.message.includes("Not Found") || e.message.includes("404")) {
           manifestSha = null;
-          currentManifest = { mc_version: "1.21.1", neoforge_version: "21.1.92", updated_at: "", mods: [] };
-          renderMods();
-          showToast("manifest.json no existe aún; se creará al subir el primer mod.", "ok");
+          renderItems();
+          showToast("manifest.json no existe aún; se creará al guardar.", "ok");
         } else {
           showToast(`Error al leer manifest.json: ${e.message}`, "error");
         }
       }
     }
 
-    function renderMods() {
-      const list = document.getElementById("modList");
-      const mods = currentManifest.mods || [];
-      document.getElementById("modCount").textContent = mods.length;
+    function renderItems() {
+      const list = document.getElementById("itemList");
+      const items = currentManifest[activeTab] || [];
+      document.getElementById("itemCount").textContent = items.length;
       list.innerHTML = "";
 
-      if (mods.length === 0) {
-        list.innerHTML = `<li class="mod-item" style="color:var(--muted);">No hay mods publicados todavía.</li>`;
+      if (items.length === 0) {
+        list.innerHTML = `<li class="mod-item" style="color:var(--muted);">No hay archivos publicados en esta categoría todavía.</li>`;
         return;
       }
 
-      mods.forEach((mod) => {
+      items.forEach((item) => {
         const li = document.createElement("li");
         li.className = "mod-item";
         li.innerHTML = `
           <div>
-            <div class="mod-name">${escapeHtml(mod.nombre)}</div>
-            <div class="mod-sha">SHA-256: ${escapeHtml(mod.sha256)}</div>
+            <div class="mod-name">${escapeHtml(item.nombre)}</div>
+            <div class="mod-sha">SHA-256: ${escapeHtml(item.sha256)}</div>
           </div>
-          <button class="btn btn-danger" onclick="deleteMod('${escapeAttr(mod.nombre)}')">Eliminar</button>
+          <button class="btn btn-danger" onclick="deleteItem('${escapeAttr(item.nombre)}')">Eliminar</button>
         `;
         list.appendChild(li);
       });
@@ -406,14 +524,51 @@
         body: JSON.stringify(body),
       });
       manifestSha = res.content.sha;
-      renderMods();
+      renderItems();
+    }
+
+    async function saveChangelog() {
+      try {
+        currentManifest.changelog = document.getElementById("changelogInput").value.trim();
+        await saveManifest("Update changelog in manifest.json");
+        showToast("Novedades guardadas en manifest.json.", "ok");
+      } catch (e) {
+        showToast(`Error al guardar novedades: ${e.message}`, "error");
+      }
+    }
+
+    async function uploadBufferToRepo(filename, buffer, targetTab = activeTab) {
+      const meta = TAB_META[targetTab];
+      const hash = await sha256Hex(buffer);
+      const remotePath = `${meta.folder}/${filename}`;
+
+      let existingSha = null;
+      try {
+        const existing = await ghFetch(`${remotePath}?ref=${encodeURIComponent(config.branch)}`);
+        existingSha = existing.sha;
+      } catch {}
+
+      const payload = {
+        message: `Upload ${meta.folder}/${filename}`,
+        content: arrayBufferToBase64(buffer),
+        branch: config.branch,
+      };
+      if (existingSha) payload.sha = existingSha;
+
+      await ghFetch(remotePath, { method: "PUT", body: JSON.stringify(payload) });
+
+      const rawUrl = `https://raw.githubusercontent.com/${config.owner}/${config.repo}/${config.branch}/${meta.folder}/${encodeURIComponent(filename)}`;
+      if (!Array.isArray(currentManifest[targetTab])) currentManifest[targetTab] = [];
+      const idx = currentManifest[targetTab].findIndex((m) => m.nombre === filename);
+      const entry = { nombre: filename, url_descarga: rawUrl, sha256: hash };
+      if (idx >= 0) currentManifest[targetTab][idx] = entry;
+      else currentManifest[targetTab].push(entry);
     }
 
     async function uploadFiles(files) {
-      const jars = Array.from(files).filter((f) => f.name.toLowerCase().endsWith(".jar"));
-      if (jars.length === 0) {
-        return showToast("Solo se permiten archivos .jar", "error");
-      }
+      const meta = TAB_META[activeTab];
+      const valid = Array.from(files).filter((f) => f.name.toLowerCase().endsWith(meta.ext));
+      if (valid.length === 0) return showToast(`Solo se permiten archivos ${meta.ext} en esta pestaña.`, "error");
 
       const wrap = document.getElementById("progressWrap");
       const fill = document.getElementById("progressFill");
@@ -421,46 +576,17 @@
       wrap.style.display = "block";
 
       try {
-        for (let i = 0; i < jars.length; i++) {
-          const file = jars[i];
-          text.textContent = `Procesando (${i + 1}/${jars.length}): ${file.name}...`;
-          fill.style.width = `${Math.round(((i) / jars.length) * 100)}%`;
-
+        for (let i = 0; i < valid.length; i++) {
+          const file = valid[i];
+          text.textContent = `Subiendo (${i + 1}/${valid.length}): ${file.name}...`;
+          fill.style.width = `${Math.round((i / valid.length) * 100)}%`;
           const buffer = await file.arrayBuffer();
-          const hash = await sha256Hex(buffer);
-          const remotePath = `mods/${file.name}`;
-
-          // Verificar si ya existe para obtener su sha de Git (necesario para sobrescribir)
-          let existingSha = null;
-          try {
-            const existing = await ghFetch(`${remotePath}?ref=${encodeURIComponent(config.branch)}`);
-            existingSha = existing.sha;
-          } catch {}
-
-          const payload = {
-            message: `Upload mod ${file.name}`,
-            content: arrayBufferToBase64(buffer),
-            branch: config.branch,
-          };
-          if (existingSha) payload.sha = existingSha;
-
-          await ghFetch(remotePath, {
-            method: "PUT",
-            body: JSON.stringify(payload),
-          });
-
-          const rawUrl = `https://raw.githubusercontent.com/${config.owner}/${config.repo}/${config.branch}/mods/${encodeURIComponent(file.name)}`;
-          const idx = currentManifest.mods.findIndex((m) => m.nombre === file.name);
-          const entry = { nombre: file.name, url_descarga: rawUrl, sha256: hash };
-          if (idx >= 0) currentManifest.mods[idx] = entry;
-          else currentManifest.mods.push(entry);
-
-          fill.style.width = `${Math.round(((i + 1) / jars.length) * 100)}%`;
+          await uploadBufferToRepo(file.name, buffer, activeTab);
+          fill.style.width = `${Math.round(((i + 1) / valid.length) * 100)}%`;
         }
-
         text.textContent = "Actualizando manifest.json...";
-        await saveManifest(`Update manifest.json (+${jars.length} mod(s))`);
-        showToast(`${jars.length} mod(s) subido(s) y manifest actualizado.`, "ok");
+        await saveManifest(`Update manifest.json (+${valid.length} ${meta.folder})`);
+        showToast(`${valid.length} archivo(s) subido(s) correctamente.`, "ok");
       } catch (e) {
         showToast(`Error al subir: ${e.message}`, "error");
       } finally {
@@ -468,16 +594,17 @@
       }
     }
 
-    async function deleteMod(filename) {
+    async function deleteItem(filename) {
       if (!confirm(`¿Eliminar ${filename} del repositorio?`)) return;
+      const meta = TAB_META[activeTab];
       try {
-        const remotePath = `mods/${filename}`;
+        const remotePath = `${meta.folder}/${filename}`;
         try {
           const fileInfo = await ghFetch(`${remotePath}?ref=${encodeURIComponent(config.branch)}`);
           await ghFetch(remotePath, {
             method: "DELETE",
             body: JSON.stringify({
-              message: `Delete mod ${filename}`,
+              message: `Delete ${remotePath}`,
               sha: fileInfo.sha,
               branch: config.branch,
             }),
@@ -485,8 +612,7 @@
         } catch (e) {
           if (!e.message.includes("Not Found") && !e.message.includes("404")) throw e;
         }
-
-        currentManifest.mods = currentManifest.mods.filter((m) => m.nombre !== filename);
+        currentManifest[activeTab] = (currentManifest[activeTab] || []).filter((m) => m.nombre !== filename);
         await saveManifest(`Remove ${filename} from manifest.json`);
         showToast(`${filename} eliminado.`, "ok");
       } catch (e) {
@@ -494,7 +620,75 @@
       }
     }
 
-    // Drag & Drop handlers
+    // --------------------------------------------------------------------------
+    // BUSCADOR E INSTALADOR DIRECTO DE MODRINTH
+    // --------------------------------------------------------------------------
+    async function searchModrinth() {
+      const q = document.getElementById("mrSearchInput").value.trim();
+      const box = document.getElementById("mrResults");
+      if (!q) return;
+      box.innerHTML = `<div style="color:var(--muted);font-size:0.9rem;">Buscando en Modrinth...</div>`;
+
+      try {
+        const facets = encodeURIComponent('[["versions:1.21.1"],["categories:neoforge"],["project_type:mod"]]');
+        const res = await fetch(`https://api.modrinth.com/v2/search?query=${encodeURIComponent(q)}&facets=${facets}&limit=8`);
+        const data = await res.json();
+        const hits = data.hits || [];
+        if (hits.length === 0) {
+          box.innerHTML = `<div style="color:var(--muted);font-size:0.9rem;">No se encontraron mods para 1.21.1 NeoForge.</div>`;
+          return;
+        }
+        box.innerHTML = "";
+        hits.forEach((h) => {
+          const div = document.createElement("div");
+          div.className = "mr-item";
+          div.innerHTML = `
+            <img class="mr-icon" src="${escapeHtml(h.icon_url || '')}" alt="" onerror="this.style.visibility='hidden'" />
+            <div class="mr-info">
+              <div class="mr-title">${escapeHtml(h.title)}</div>
+              <div class="mr-desc">${escapeHtml(h.description || '')}</div>
+            </div>
+            <button class="btn" onclick="installFromModrinth('${escapeAttr(h.project_id)}', this)">Instalar</button>
+          `;
+          box.appendChild(div);
+        });
+      } catch (e) {
+        box.innerHTML = `<div style="color:var(--danger);font-size:0.9rem;">Error al buscar en Modrinth: ${escapeHtml(e.message)}</div>`;
+      }
+    }
+
+    async function installFromModrinth(projectId, btn) {
+      const origText = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = "Descargando...";
+      try {
+        const loaders = encodeURIComponent('["neoforge"]');
+        const versions = encodeURIComponent('["1.21.1"]');
+        const vr = await fetch(`https://api.modrinth.com/v2/project/${projectId}/version?loaders=${loaders}&game_versions=${versions}`);
+        const vlist = await vr.json();
+        if (!vlist.length) throw new Error("Sin versión compatible para 1.21.1 NeoForge.");
+
+        const files = vlist[0].files || [];
+        const fileObj = files.find((f) => f.primary) || files[0];
+        if (!fileObj) throw new Error("No se encontró el archivo .jar.");
+
+        btn.textContent = "Subiendo...";
+        const jarRes = await fetch(fileObj.url);
+        if (!jarRes.ok) throw new Error("No se pudo descargar el .jar desde Modrinth.");
+        const buffer = await jarRes.arrayBuffer();
+
+        await uploadBufferToRepo(fileObj.filename, buffer, "mods");
+        await saveManifest(`Install ${fileObj.filename} from Modrinth`);
+
+        btn.textContent = "Instalado ✓";
+        showToast(`${fileObj.filename} instalado desde Modrinth.`, "ok");
+      } catch (e) {
+        btn.disabled = false;
+        btn.textContent = origText;
+        showToast(`Error: ${e.message}`, "error");
+      }
+    }
+
     const dz = document.getElementById("dropzone");
     dz.addEventListener("dragover", (e) => { e.preventDefault(); dz.classList.add("dragover"); });
     dz.addEventListener("dragleave", () => dz.classList.remove("dragover"));
