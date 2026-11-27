@@ -657,31 +657,64 @@
       }
     }
 
+    async function installModrinthProjectRecursive(projectId, visited, installedNames, statusCb) {
+      if (!projectId || visited.has(projectId)) return;
+      visited.add(projectId);
+
+      const loaders = encodeURIComponent('["neoforge"]');
+      const versions = encodeURIComponent('["1.21.1"]');
+      const vr = await fetch(`https://api.modrinth.com/v2/project/${projectId}/version?loaders=${loaders}&game_versions=${versions}`);
+      const vlist = await vr.json();
+      if (!vlist.length) throw new Error(`Sin versión compatible para 1.21.1 NeoForge (${projectId}).`);
+
+      const ver = vlist[0];
+      const files = ver.files || [];
+      const fileObj = files.find((f) => f.primary) || files[0];
+      if (!fileObj) throw new Error("No se encontró el archivo .jar.");
+
+      // Instalar primero dependencias obligatorias (required)
+      const reqDeps = (ver.dependencies || []).filter((d) => d.dependency_type === "required" && d.project_id);
+      for (const dep of reqDeps) {
+        await installModrinthProjectRecursive(dep.project_id, visited, installedNames, statusCb);
+      }
+
+      // Si ya está exactamente ese archivo en manifest, no volver a subirlo
+      if ((currentManifest.mods || []).some((m) => m.nombre === fileObj.filename)) {
+        return;
+      }
+
+      statusCb(`Subiendo ${fileObj.filename}...`);
+      const jarRes = await fetch(fileObj.url);
+      if (!jarRes.ok) throw new Error(`No se pudo descargar ${fileObj.filename} desde Modrinth.`);
+      const buffer = await jarRes.arrayBuffer();
+
+      await uploadBufferToRepo(fileObj.filename, buffer, "mods");
+      installedNames.push(fileObj.filename);
+    }
+
     async function installFromModrinth(projectId, btn) {
       const origText = btn.textContent;
       btn.disabled = true;
-      btn.textContent = "Descargando...";
+      btn.textContent = "Revisando...";
       try {
-        const loaders = encodeURIComponent('["neoforge"]');
-        const versions = encodeURIComponent('["1.21.1"]');
-        const vr = await fetch(`https://api.modrinth.com/v2/project/${projectId}/version?loaders=${loaders}&game_versions=${versions}`);
-        const vlist = await vr.json();
-        if (!vlist.length) throw new Error("Sin versión compatible para 1.21.1 NeoForge.");
+        const installedNames = [];
+        await installModrinthProjectRecursive(projectId, new Set(), installedNames, (msg) => {
+          btn.textContent = msg.slice(0, 22);
+        });
 
-        const files = vlist[0].files || [];
-        const fileObj = files.find((f) => f.primary) || files[0];
-        if (!fileObj) throw new Error("No se encontró el archivo .jar.");
-
-        btn.textContent = "Subiendo...";
-        const jarRes = await fetch(fileObj.url);
-        if (!jarRes.ok) throw new Error("No se pudo descargar el .jar desde Modrinth.");
-        const buffer = await jarRes.arrayBuffer();
-
-        await uploadBufferToRepo(fileObj.filename, buffer, "mods");
-        await saveManifest(`Install ${fileObj.filename} from Modrinth`);
+        if (installedNames.length > 0) {
+          await saveManifest(`Install ${installedNames.join(", ")} from Modrinth`);
+        }
 
         btn.textContent = "Instalado ✓";
-        showToast(`${fileObj.filename} instalado desde Modrinth.`, "ok");
+        const extraCount = Math.max(0, installedNames.length - 1);
+        const msg =
+          installedNames.length === 0
+            ? "El mod ya estaba instalado."
+            : extraCount > 0
+              ? `${installedNames[installedNames.length - 1]} + ${extraCount} dependencia(s) instaladas.`
+              : `${installedNames[0]} instalado desde Modrinth.`;
+        showToast(msg, "ok");
       } catch (e) {
         btn.disabled = false;
         btn.textContent = origText;
