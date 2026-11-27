@@ -1,12 +1,6 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.92",
-  "updated_at": "2026-11-27T20:43:15.224Z",
-  "mods": [
-    {
-      "nombre": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
-      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/modernfix-neoforge-5.27.27%2Bmc1.21.1.jar",
-      "sha256": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b"
-    }
-  ]
+  "updated_at": "2026-11-27T20:45:04.399Z",
+  "mods": []
 }
