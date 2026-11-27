@@ -273,16 +273,23 @@
 
     <!-- PANEL ADMIN -->
     <section id="adminPanel" class="hidden">
-      <!-- Novedades / Changelog -->
+      <!-- Novedades / Changelog + Versión NeoForge -->
       <div class="card">
         <div class="card-title">
-          <span>Novedades del Servidor (se muestran en el Launcher)</span>
+          <span>Ajustes del Pack y Novedades</span>
           <span class="badge" id="repoBadge"></span>
         </div>
-        <div style="display:flex; gap:10px; align-items:flex-start;">
-          <textarea id="changelogInput" rows="2" placeholder="Ej: Agregamos Create y actualizamos JEI. ¡Nos vemos en el server!"></textarea>
-          <button class="btn" style="white-space:nowrap;" onclick="saveChangelog()">Guardar</button>
+        <div class="grid" style="margin-bottom:10px;">
+          <div>
+            <label for="neoforgeInput">Versión de NeoForge (1.21.1)</label>
+            <input id="neoforgeInput" type="text" value="21.1.219" placeholder="21.1.219" />
+          </div>
+          <div style="grid-column: span 2;">
+            <label for="changelogInput">Novedades (se muestran en el Launcher)</label>
+            <input id="changelogInput" type="text" placeholder="Ej: Agregamos Create y actualizamos NeoForge." />
+          </div>
         </div>
+        <button class="btn" onclick="savePackSettings()">Guardar Ajustes del Pack</button>
       </div>
 
       <!-- Pestañas: Mods / Resource Packs / Shader Packs -->
@@ -345,7 +352,7 @@
     let activeTab = "mods";
     let currentManifest = {
       mc_version: "1.21.1",
-      neoforge_version: "21.1.92",
+      neoforge_version: "21.1.219",
       changelog: "",
       updated_at: "",
       mods: [],
@@ -472,6 +479,7 @@
         if (!Array.isArray(currentManifest.mods)) currentManifest.mods = [];
         if (!Array.isArray(currentManifest.resourcepacks)) currentManifest.resourcepacks = [];
         if (!Array.isArray(currentManifest.shaderpacks)) currentManifest.shaderpacks = [];
+        document.getElementById("neoforgeInput").value = currentManifest.neoforge_version || "21.1.219";
         document.getElementById("changelogInput").value = currentManifest.changelog || "";
         renderItems();
       } catch (e) {
@@ -527,13 +535,15 @@
       renderItems();
     }
 
-    async function saveChangelog() {
+    async function savePackSettings() {
       try {
+        const nf = document.getElementById("neoforgeInput").value.trim();
+        if (nf) currentManifest.neoforge_version = nf;
         currentManifest.changelog = document.getElementById("changelogInput").value.trim();
-        await saveManifest("Update changelog in manifest.json");
-        showToast("Novedades guardadas en manifest.json.", "ok");
+        await saveManifest("Update pack settings in manifest.json");
+        showToast("Versión de NeoForge y novedades guardadas.", "ok");
       } catch (e) {
-        showToast(`Error al guardar novedades: ${e.message}`, "error");
+        showToast(`Error al guardar ajustes: ${e.message}`, "error");
       }
     }
 
