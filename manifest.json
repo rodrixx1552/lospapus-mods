@@ -1,7 +1,7 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.265",
-  "updated_at": "2026-11-28T19:02:35.635Z",
+  "updated_at": "2026-11-28T19:09:12.054Z",
   "mods": [
     {
       "nombre": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -655,6 +655,12 @@
     }
   ],
   "resourcepacks": [],
-  "shaderpacks": [],
+  "shaderpacks": [
+    {
+      "nombre": "photon_v1.3b.zip",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/shaderpacks/photon_v1.3b.zip",
+      "sha256": "120897768eaa8cb1f14a3e98f88dff009ae3204ee3b96904a4fe8586edfc1ead"
+    }
+  ],
   "changelog": ""
 }
