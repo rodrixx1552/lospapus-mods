@@ -1,12 +1,362 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.219",
-  "updated_at": "2026-11-28T03:01:36.108Z",
+  "updated_at": "2026-11-28T18:04:13.255Z",
   "mods": [
     {
       "nombre": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
       "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
       "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702"
+    },
+    {
+      "nombre": "kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/kaleidoscopetavern-1.2.0-neoforge%2Bmc1.21.1.jar",
+      "sha256": "03f35e1e614953b22cd1f5e34345613f3a6a283bf1b1c99659b57d58970edeff"
+    },
+    {
+      "nombre": "kirrisarcade-neoforge-1.21.1-1.1.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/kirrisarcade-neoforge-1.21.1-1.1.0.jar",
+      "sha256": "31f135e56a9de8a0af298e9a89572fd491a8af98ede7d97cc1ef29ad1059d9f7"
+    },
+    {
+      "nombre": "Kiwi-1.21.1-NeoForge-15.8.7.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Kiwi-1.21.1-NeoForge-15.8.7.jar",
+      "sha256": "f1222ac3773b2814d40ee6e77129bb27a29d82ec76d7a878ba23d3f5f9f8a392"
+    },
+    {
+      "nombre": "kuronomy-4.1.1-neoforge-1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/kuronomy-4.1.1-neoforge-1.21.1.jar",
+      "sha256": "5c8f0be0db9bf3aca5c2b9b6d688334c8ffad7607ef43bb21bee7c3c9c456f7b"
+    },
+    {
+      "nombre": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+      "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757"
+    },
+    {
+      "nombre": "mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+      "sha256": "819fda8059b210e9de8b9275c8b8e0d931054af5a5ad47771c72d9fd4ab85e88"
+    },
+    {
+      "nombre": "mdm-3.1-neoforge-1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/mdm-3.1-neoforge-1.21.1.jar",
+      "sha256": "effaec928e263e8e5ba6d7f254099b8d5281d35cade3ab102e3d46a754b35f21"
+    },
+    {
+      "nombre": "mezz_config-1.21.1-neoforge-0.6.10-standalone.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/mezz_config-1.21.1-neoforge-0.6.10-standalone.jar",
+      "sha256": "6f596cec9b531dd386ad6342c3deb5b27de4b4a4754ce30835f8ecc2e75f8703"
+    },
+    {
+      "nombre": "mighty_mail-neoforge-1.21.1-1.1.4.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/mighty_mail-neoforge-1.21.1-1.1.4.jar",
+      "sha256": "ce5ea21cb6348769953ec68a9adb4288f033cbdfe720aa6cf7b9d78cc76526f5"
+    },
+    {
+      "nombre": "minopp-1.4.0+1.21.1+neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/minopp-1.4.0%2B1.21.1%2Bneoforge.jar",
+      "sha256": "c4c9a8b6216a31169c663d9f7429711dae28f345356012dc71fa1f850427d2be"
+    },
+    {
+      "nombre": "Mod Menu (NeoForge Edition) 1.21.1-1.0.2.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Mod%20Menu%20(NeoForge%20Edition)%201.21.1-1.0.2.jar",
+      "sha256": "254adf32afefc94a26505a79b66a64907bf07eb6e2a5890b9dd52a913fa53130"
+    },
+    {
+      "nombre": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/modernfix-neoforge-5.27.27%2Bmc1.21.1.jar",
+      "sha256": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b"
+    },
+    {
+      "nombre": "modonomicon-1.21.1-neoforge-1.123.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/modonomicon-1.21.1-neoforge-1.123.0.jar",
+      "sha256": "23f02535d579602d3da3e15397c9edc55b9dcafb6b755c1665f31d70fa6bec1f"
+    },
+    {
+      "nombre": "moonlight-1.21.1-3.7.2-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/moonlight-1.21.1-3.7.2-neoforge.jar",
+      "sha256": "4a9f15108607cc70273f8a0b6eb24e1e99af8eef44bc3ae8681767ca7ce21b0f"
+    },
+    {
+      "nombre": "moreculling-neoforge-1.21.1-1.0.10.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/moreculling-neoforge-1.21.1-1.0.10.jar",
+      "sha256": "008068af65deec86382b4fdde61e7f495e54861cc28d5a5b000c32b435213ed3"
+    },
+    {
+      "nombre": "nenus_pop_plushies-2.11-neoforge-1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/nenus_pop_plushies-2.11-neoforge-1.21.1.jar",
+      "sha256": "45fd62ea4601a39242282850207380ac95d59cadca3f1330c5ebc72e56d7887b"
+    },
+    {
+      "nombre": "neoforge-runiclib-1.21.1-5.0.7.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/neoforge-runiclib-1.21.1-5.0.7.jar",
+      "sha256": "a6ce49f1025b257437ab4ed88551faa78fe22b863dfa18897c712a1ebba2af86"
+    },
+    {
+      "nombre": "neoforge-urban_decor-1.21.1-1.2.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/neoforge-urban_decor-1.21.1-1.2.1.jar",
+      "sha256": "eef7f040681a6dcd2a5f325cc541f663e3221831682b278a458578ab2486714e"
+    },
+    {
+      "nombre": "nirvana-forge-2.0.11.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/nirvana-forge-2.0.11.jar",
+      "sha256": "3b9fd0c9caf8a71bfa1c6e826e62188b9b472759fadf1c0c84ecf36fd392be29"
+    },
+    {
+      "nombre": "noisium-neoforge-2.7.0+mc1.21-1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/noisium-neoforge-2.7.0%2Bmc1.21-1.21.1.jar",
+      "sha256": "ca097cd53fcdabecbcbf22e2515eb1956f313f094cd3a0506800ebf239e255f9"
+    },
+    {
+      "nombre": "Not Enough Recipe Book-NEOFORGE-0.4.3+1.21.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Not%20Enough%20Recipe%20Book-NEOFORGE-0.4.3%2B1.21.jar",
+      "sha256": "ad4abc829b00061d4e162dee0dfa74219b3474d7f21385388aca8d5f27bf23d0"
+    },
+    {
+      "nombre": "OAmP-1.21.1-V3.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/OAmP-1.21.1-V3.jar",
+      "sha256": "74311b946527c6dbdc3b7cce14604bdae60add5ec7445cbe9776a78ffc433769"
+    },
+    {
+      "nombre": "OctoLib-NEOFORGE-0.6.2+1.21.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/OctoLib-NEOFORGE-0.6.2%2B1.21.jar",
+      "sha256": "92ba07d9d9e55a65421f3c3f203c72fe5149cb024d5277267e81d812e11a7f38"
+    },
+    {
+      "nombre": "OELib-neoforge-1.21.1-0.2.3.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/OELib-neoforge-1.21.1-0.2.3.jar",
+      "sha256": "876e7d8837be3e4471880a698fbced371f5094a8610d73f72cb87ae38b4dbcae"
+    },
+    {
+      "nombre": "otyacraftenginerenewed-neoforge-3.7.3-1.21.1-beta1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/otyacraftenginerenewed-neoforge-3.7.3-1.21.1-beta1.jar",
+      "sha256": "7baa11b67d312abf832132de105bc8024d12ccf09cb2962567c83b16234cd609"
+    },
+    {
+      "nombre": "Patchouli-1.21.1-93-NEOFORGE.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Patchouli-1.21.1-93-NEOFORGE.jar",
+      "sha256": "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993"
+    },
+    {
+      "nombre": "peruviansdelight-1.21.1-1.3.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/peruviansdelight-1.21.1-1.3.0.jar",
+      "sha256": "91511bac6b89f7b752f474205dd015431b3e33262ffca2b89febed6a28a9e3f6"
+    },
+    {
+      "nombre": "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/PlayerAnimationLibNeoforge-1.1.6%2Bmc.1.21.1.jar",
+      "sha256": "e41ee06000fc95444a482018ec24b3f1e79eb111ca6b8ca119e61ceabf9136c5"
+    },
+    {
+      "nombre": "pooltable-1.7.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/pooltable-1.7.0.jar",
+      "sha256": "b575f361598118d854442cc7ebabc71433a91d5358a1e38579decf7ced0ca481"
+    },
+    {
+      "nombre": "punchy-3.0-neoforge-1.21.1-birthday.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/punchy-3.0-neoforge-1.21.1-birthday.jar",
+      "sha256": "d3e814c0e69e419c196769e666e9914bf2dc53b6226d9b120cde3c30ad5e63bd"
+    },
+    {
+      "nombre": "Quick Skin - NeoForge - 1.21.1-3.1.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Quick%20Skin%20-%20NeoForge%20-%201.21.1-3.1.1.jar",
+      "sha256": "96842095ff0065208bada05e5dc96f37f663e8fc56c8975f239c93d7dfb1e13b"
+    },
+    {
+      "nombre": "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+      "sha256": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261"
+    },
+    {
+      "nombre": "Resourcify (1.21.1-neoforge)-1.8.7.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Resourcify%20(1.21.1-neoforge)-1.8.7.jar",
+      "sha256": "e36e59e9d4d389809d2ac2701104d64140fdcb7aedf09189b94b9596b8669894"
+    },
+    {
+      "nombre": "retrocraft-0.1.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/retrocraft-0.1.0.jar",
+      "sha256": "68fed3507b578ce2d52308b6e5d54b71422993b07e5d1e62bb2ec84d6591a1d4"
+    },
+    {
+      "nombre": "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar",
+      "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
+    },
+    {
+      "nombre": "serverpress-NeoForge-1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/serverpress-NeoForge-1.21.1.jar",
+      "sha256": "69dd0e4b644bd6cabc1fe7d73ff665b6d9ba72218a6e5a700203e737f9597972"
+    },
+    {
+      "nombre": "showthelyrics-2.0.2-1.21.1-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/showthelyrics-2.0.2-1.21.1-neoforge.jar",
+      "sha256": "83688c96e9e6c44ff50b8fc3564e510f36e293ae1d7972b0b933690d5e31fa1f"
+    },
+    {
+      "nombre": "signPack-1.21.1-V1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/signPack-1.21.1-V1.jar",
+      "sha256": "84b34b4c514023cb1cc718f1bd46783f44c9d03960e5842fb6561c2757f67202"
+    },
+    {
+      "nombre": "simple_voice_broadcast-neoforge-1.21.1-1.0.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/simple_voice_broadcast-neoforge-1.21.1-1.0.0.jar",
+      "sha256": "a320ea43b7bfd6efa6b92ece03e642214bda7f0627f64d3d2ef6832f01903ac6"
+    },
+    {
+      "nombre": "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+      "sha256": "0b6594418245efbe4ae2cf7fde133878d56a4c41eff06e231ba7e1a233e0b615"
+    },
+    {
+      "nombre": "skin-weathering-neoforge-1.2.2-1.21.1-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/skin-weathering-neoforge-1.2.2-1.21.1-neoforge.jar",
+      "sha256": "d52b16dfeb636fb2a1977c8fdd5e05aaf4df5989194a17a12efc80550f21393c"
+    },
+    {
+      "nombre": "SmoothBoot-NeoForge+1.21-1.0.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/SmoothBoot-NeoForge%2B1.21-1.0.0.jar",
+      "sha256": "b6bbfd82706bb8f1b91c85395850c95e73cfe2b3edd7a85a2119e87c5fedb208"
+    },
+    {
+      "nombre": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/sodium-extra-neoforge-0.9.5%2Bmc1.21.1.jar",
+      "sha256": "37c33efdee16fc515392fd422b6ec8769cbc1079f6a2eb6cff2072411d511faf"
+    },
+    {
+      "nombre": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+      "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
+    },
+    {
+      "nombre": "spark-1.10.124-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/spark-1.10.124-neoforge.jar",
+      "sha256": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db"
+    },
+    {
+      "nombre": "StageBox-Mod-1.3.0-NeoForge-1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/StageBox-Mod-1.3.0-NeoForge-1.21.1.jar",
+      "sha256": "df28fa516bf433204f35a20be74a0142719c0d1b871787065c10a14c74037842"
+    },
+    {
+      "nombre": "stardew_fishing-3.7-1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/stardew_fishing-3.7-1.21.1.jar",
+      "sha256": "27dcd8c852bcfeb3dc0a93753f0beb55a70b374917fcb41ff13a53502f370ae4"
+    },
+    {
+      "nombre": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "sha256": "d2ba7b839a2268e4e223457e813d11aa2476c3bf708a7bba691d8fc851778a4b"
+    },
+    {
+      "nombre": "supermartijn642corelib-1.1.26-neoforge-mc1.21.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/supermartijn642corelib-1.1.26-neoforge-mc1.21.jar",
+      "sha256": "cc84edb181251ac3db45239557198ba2229332e1f9d204c651ea80c83c5e3e22"
+    },
+    {
+      "nombre": "threadtweak-1.21.1-NeoForge-1.0.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/threadtweak-1.21.1-NeoForge-1.0.0.jar",
+      "sha256": "b8914749c6e321626360df1c588c64d5af30a28a0b2533d388339a2b635524dc"
+    },
+    {
+      "nombre": "touch_n_motion_neoforge_1.21.1_1.0.5.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/touch_n_motion_neoforge_1.21.1_1.0.5.jar",
+      "sha256": "c17d3b7827e4c1f581d890c42dcef73901a17994006ce946908abe27ba3313b9"
+    },
+    {
+      "nombre": "traductor_es-neoforge-1.21.1-1.0.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/traductor_es-neoforge-1.21.1-1.0.0.jar",
+      "sha256": "644323be579690f1777fda19f4038bed2bf45d2b457e8d5fad2e3bfc7dbcab43"
+    },
+    {
+      "nombre": "trmt-0.5.1-1.21.1-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/trmt-0.5.1-1.21.1-neoforge.jar",
+      "sha256": "587ffebf3ac00e6a4740502aca4ab25d929d425c945841db76a3d40556cf1682"
+    },
+    {
+      "nombre": "twilightteleport-1.0.1+neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/twilightteleport-1.0.1%2Bneoforge.jar",
+      "sha256": "500d837504ea9de039324567308c112cdd5ca32cbd81946a346da04f98713bfb"
+    },
+    {
+      "nombre": "vanilla_timber-2.0.0-1.21.1-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/vanilla_timber-2.0.0-1.21.1-neoforge.jar",
+      "sha256": "ea5c2955d3d15136bc0f4c900f524c98db81ea1d193be4c888664118d2ad0f12"
+    },
+    {
+      "nombre": "voicechat-neoforge-1.21.1-2.6.27.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/voicechat-neoforge-1.21.1-2.6.27.jar",
+      "sha256": "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df"
+    },
+    {
+      "nombre": "waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar",
+      "sha256": "bd118e6b3a7740dc14b21ddb9ba771acf152b4fd9e098b99aab72185fc3b1108"
+    },
+    {
+      "nombre": "watermedia_youtube_plugin-2.1.2.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/watermedia_youtube_plugin-2.1.2.jar",
+      "sha256": "95c2841103b4d1e0c222f29b49d9500c0d5306772aa18c6eb11925be6ff7507e"
+    },
+    {
+      "nombre": "watermedia-2.1.37.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/watermedia-2.1.37.jar",
+      "sha256": "cdd8e1b50e4dee0892c5ed02724cea6b1a74d2b718c7e974c9cfc0efa8c10389"
+    },
+    {
+      "nombre": "watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
+      "sha256": "3568da15d2687137b59aa2361c8fa0259d2a4774978fb3658c9c2cce9923a2d2"
+    },
+    {
+      "nombre": "waveycapes-neoforge-1.11.3-mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/waveycapes-neoforge-1.11.3-mc1.21.1.jar",
+      "sha256": "f24f8bf4282c67f0cb9278e92264d801f7ccd4eafd7a76be1b836f525ec190a1"
+    },
+    {
+      "nombre": "wavify-1.2.1-1.21.1-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/wavify-1.2.1-1.21.1-neoforge.jar",
+      "sha256": "cd3ba0a4fefd3f422d4c1c594ef2efa80479fbc3a04d81686924eabf30ecf99c"
+    },
+    {
+      "nombre": "weatherglass-0.5.0-1.21.1-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/weatherglass-0.5.0-1.21.1-neoforge.jar",
+      "sha256": "4ffc94229cb17db4b107c697731b190b179e6164f022e70f99417e3bc30bc447"
+    },
+    {
+      "nombre": "whimsy_deco-1.3-1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/whimsy_deco-1.3-1.21.1.jar",
+      "sha256": "72956a88799141f052bfd3f3cadfdebb0b7415eb8c955b49ee4f2e113f6bbb4f"
+    },
+    {
+      "nombre": "XeKr's Decoration-1.21.1-NeoForge-1.1.10.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/XeKr's%20Decoration-1.21.1-NeoForge-1.1.10.jar",
+      "sha256": "2cac1a4b1b262adafc9b159169d70d2a8ae68d57c6aee8ae14a91e22103da3db"
+    },
+    {
+      "nombre": "xercapaint-neoforge-1.21.1-2.0.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/xercapaint-neoforge-1.21.1-2.0.1.jar",
+      "sha256": "2f1ddfdfa491bb3bea56c935d767c25931bef8ee55fd0c952f98130100cb1218"
+    },
+    {
+      "nombre": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+      "sha256": "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f"
+    },
+    {
+      "nombre": "kaleidoscope_world_liquor-1.1.12-neoforge+1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/kaleidoscope_world_liquor-1.1.12-neoforge%2B1.21.1.jar",
+      "sha256": "d963089ad0a7f99a8950171d76913cfeea99a0126ee12b16c72c3162f8545da3"
+    },
+    {
+      "nombre": "kaleidoscopecookery-1.6.0-neoforge+mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/kaleidoscopecookery-1.6.0-neoforge%2Bmc1.21.1.jar",
+      "sha256": "e93784a3f17e546ebfa7c449572933bf67c6b694c01cb26b83ad120c40452b33"
+    },
+    {
+      "nombre": "kaleidoscopedoll-1.4.2-neoforge+mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/kaleidoscopedoll-1.4.2-neoforge%2Bmc1.21.1.jar",
+      "sha256": "f802743a879892b7d62210e43a1f25f46e7f4f94852ff1b531d8affb23da2951"
     }
   ],
   "resourcepacks": [],
