@@ -1,7 +1,7 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.265",
-  "updated_at": "2026-11-28T19:00:24.436Z",
+  "updated_at": "2026-11-28T19:00:48.834Z",
   "mods": [
     {
       "nombre": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -187,11 +187,6 @@
       "nombre": "showthelyrics-2.0.2-1.21.1-neoforge.jar",
       "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/showthelyrics-2.0.2-1.21.1-neoforge.jar",
       "sha256": "83688c96e9e6c44ff50b8fc3564e510f36e293ae1d7972b0b933690d5e31fa1f"
-    },
-    {
-      "nombre": "signPack-1.21.1-V1.jar",
-      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/signPack-1.21.1-V1.jar",
-      "sha256": "84b34b4c514023cb1cc718f1bd46783f44c9d03960e5842fb6561c2757f67202"
     },
     {
       "nombre": "simple_voice_broadcast-neoforge-1.21.1-1.0.0.jar",
