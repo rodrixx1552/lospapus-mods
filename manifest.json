@@ -1,7 +1,7 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.265",
-  "updated_at": "2026-11-28T19:09:12.054Z",
+  "updated_at": "2026-11-28T19:09:27.113Z",
   "mods": [
     {
       "nombre": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -660,6 +660,11 @@
       "nombre": "photon_v1.3b.zip",
       "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/shaderpacks/photon_v1.3b.zip",
       "sha256": "120897768eaa8cb1f14a3e98f88dff009ae3204ee3b96904a4fe8586edfc1ead"
+    },
+    {
+      "nombre": "Sildur's Vibrant Shaders v1.51 Extreme-VL.zip",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/shaderpacks/Sildur's%20Vibrant%20Shaders%20v1.51%20Extreme-VL.zip",
+      "sha256": "2c88fa2ad00e9006c4bc469fb3438376345b00fa31adad0d716a12a72cce182b"
     }
   ],
   "changelog": ""
