@@ -1,7 +1,7 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.265",
-  "updated_at": "2026-11-28T19:09:27.113Z",
+  "updated_at": "2026-11-28T19:10:22.793Z",
   "mods": [
     {
       "nombre": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -665,6 +665,11 @@
       "nombre": "Sildur's Vibrant Shaders v1.51 Extreme-VL.zip",
       "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/shaderpacks/Sildur's%20Vibrant%20Shaders%20v1.51%20Extreme-VL.zip",
       "sha256": "2c88fa2ad00e9006c4bc469fb3438376345b00fa31adad0d716a12a72cce182b"
+    },
+    {
+      "nombre": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "sha256": "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c"
     }
   ],
   "changelog": ""
