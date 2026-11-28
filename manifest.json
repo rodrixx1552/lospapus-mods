@@ -1,7 +1,7 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.265",
-  "updated_at": "2026-11-28T18:45:28.407Z",
+  "updated_at": "2026-11-28T18:45:52.557Z",
   "mods": [
     {
       "nombre": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -112,11 +112,6 @@
       "nombre": "Not Enough Recipe Book-NEOFORGE-0.4.3+1.21.jar",
       "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Not%20Enough%20Recipe%20Book-NEOFORGE-0.4.3%2B1.21.jar",
       "sha256": "ad4abc829b00061d4e162dee0dfa74219b3474d7f21385388aca8d5f27bf23d0"
-    },
-    {
-      "nombre": "OAmP-1.21.1-V3.jar",
-      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/OAmP-1.21.1-V3.jar",
-      "sha256": "74311b946527c6dbdc3b7cce14604bdae60add5ec7445cbe9776a78ffc433769"
     },
     {
       "nombre": "OctoLib-NEOFORGE-0.6.2+1.21.jar",
