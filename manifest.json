@@ -1,7 +1,7 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.265",
-  "updated_at": "2026-11-28T19:00:48.834Z",
+  "updated_at": "2026-11-28T19:02:35.635Z",
   "mods": [
     {
       "nombre": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -607,11 +607,6 @@
       "nombre": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
       "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
       "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
-    },
-    {
-      "nombre": "ivrenderfix-neoforge-1.21.1-1.0.0-visible.9.jar",
-      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/ivrenderfix-neoforge-1.21.1-1.0.0-visible.9.jar",
-      "sha256": "b826c261c66f0d5bdd24c3d57e4ef7d686ce37a66baedaea41c3fe216f8f739e"
     },
     {
       "nombre": "jei-1.21.1-neoforge-19.70.0.469.jar",
