@@ -1,7 +1,7 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.265",
-  "updated_at": "2026-11-28T18:52:34.583Z",
+  "updated_at": "2026-11-28T19:00:24.436Z",
   "mods": [
     {
       "nombre": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -597,11 +597,6 @@
       "nombre": "icys-better-horses-2.1.8-neo-1.21.1.jar",
       "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/icys-better-horses-2.1.8-neo-1.21.1.jar",
       "sha256": "64e3cddbe34a6a4d5c2c95da31e169f02e9b896de1623069fc90da4542aec687"
-    },
-    {
-      "nombre": "Immersive Vehicles-1.21.1-24.0.0.jar",
-      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Immersive%20Vehicles-1.21.1-24.0.0.jar",
-      "sha256": "1d2f7512604636265703b29fdf13d7f8ef2323694b6435f4392973da6e78d251"
     },
     {
       "nombre": "immersive_furniture-neoforge-0.3.4+1.21.1.jar",
