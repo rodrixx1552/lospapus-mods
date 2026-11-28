@@ -1,7 +1,7 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.219",
-  "updated_at": "2026-11-28T18:04:13.255Z",
+  "updated_at": "2026-11-28T18:13:45.198Z",
   "mods": [
     {
       "nombre": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -357,6 +357,321 @@
       "nombre": "kaleidoscopedoll-1.4.2-neoforge+mc1.21.1.jar",
       "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/kaleidoscopedoll-1.4.2-neoforge%2Bmc1.21.1.jar",
       "sha256": "f802743a879892b7d62210e43a1f25f46e7f4f94852ff1b531d8affb23da2951"
+    },
+    {
+      "nombre": "BetterF3-11.0.3-NeoForge-1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/BetterF3-11.0.3-NeoForge-1.21.1.jar",
+      "sha256": "1a97b6ca5c81b3b18d653f403929908e3b48bb1bdb6e8bd8559f89cf0294dc26"
+    },
+    {
+      "nombre": "blockandboard-neoforge-1.21.1-0.4.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/blockandboard-neoforge-1.21.1-0.4.1.jar",
+      "sha256": "638b455553c35a48202d91d0f4b82460c5d28c01a717a1921720e51578f0f17a"
+    },
+    {
+      "nombre": "BlockPops - NeoForge - 1.21.1-2.0.2.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/BlockPops%20-%20NeoForge%20-%201.21.1-2.0.2.jar",
+      "sha256": "4ef9e7ef3050381663eeed756d79423963e9013c4ab9bf6e50bdb2dc4d7219b4"
+    },
+    {
+      "nombre": "bookofdragons-1.4.1-1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/bookofdragons-1.4.1-1.21.1.jar",
+      "sha256": "eec8df51cc56ceb42e7e17e5644d97825b72c93a0dbb1769d02335ee7faaa6d5"
+    },
+    {
+      "nombre": "catfighting-neoforge-1.21.1-1.2.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/catfighting-neoforge-1.21.1-1.2.0.jar",
+      "sha256": "c21fb756faf00da4018c340d9a74be179d68719ac16dfcc0b34f38f54acce8ab"
+    },
+    {
+      "nombre": "chileandelight-1.0.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/chileandelight-1.0.0.jar",
+      "sha256": "daa1df9cc95d162d1bec2a8a9a4a889fed18d72119299f0c5f754a1eb40e483e"
+    },
+    {
+      "nombre": "Cinematic Interaction-NeoForge-1.21.1-0.18.30.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Cinematic%20Interaction-NeoForge-1.21.1-0.18.30.jar",
+      "sha256": "4a6bb18685bb8adbd2ee08a242b08088dbd5d9ddf0bf1c3d140269107ba4d7c5"
+    },
+    {
+      "nombre": "cloth-config-15.0.140-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/cloth-config-15.0.140-neoforge.jar",
+      "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4"
+    },
+    {
+      "nombre": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e"
+    },
+    {
+      "nombre": "connector-2.0.0-beta.17+1.21.1-full.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/connector-2.0.0-beta.17%2B1.21.1-full.jar",
+      "sha256": "ca70b57df3a7a4e8d211fea7ff3ae77e768482af374f26bf953ff5fd755564f0"
+    },
+    {
+      "nombre": "ConnectorExtras-1.12.1+1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/ConnectorExtras-1.12.1%2B1.21.1.jar",
+      "sha256": "ee89c3425b9a4bff766aaff02ccf8110c06f5da6ef5d71974556885cf25d4880"
+    },
+    {
+      "nombre": "Contact-neoforge-1.21.1-1.2.3.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Contact-neoforge-1.21.1-1.2.3.jar",
+      "sha256": "2a595782f70d01be34e3939b24ba94b0d5c8bf0a052f36e53db798b612697841"
+    },
+    {
+      "nombre": "couplesmod-1.0.3.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/couplesmod-1.0.3.jar",
+      "sha256": "d6b7c0eb646145052d02300702546d4b4da8795aca87aee0ef86472425467945"
+    },
+    {
+      "nombre": "crazyphone-1.8.0-beta.5.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/crazyphone-1.8.0-beta.5.jar",
+      "sha256": "6a04dcb45c7816a34f9a10a16e1ab735c210e6323b05825f3a492ab6c01dabbf"
+    },
+    {
+      "nombre": "createbetterfps-1.21.1-1.1.5.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/createbetterfps-1.21.1-1.1.5.jar",
+      "sha256": "13fff8caa3fd6de652d12f8a989180c502bc11009e2a16bb0f89bb47fa57bac3"
+    },
+    {
+      "nombre": "CreativeCore_NEOFORGE_v2.13.51_mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/CreativeCore_NEOFORGE_v2.13.51_mc1.21.1.jar",
+      "sha256": "911b612783b00d9ebef63a700d1fb96d700915991f71063a047796465ce7be84"
+    },
+    {
+      "nombre": "croptopia-neoforge-1.21.1-4.2.4.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/croptopia-neoforge-1.21.1-4.2.4.jar",
+      "sha256": "6bbca7da92548a727abd29bc04fbd659dff87718ae24a1558d8ae83f654c6574"
+    },
+    {
+      "nombre": "curios-neoforge-9.5.1+1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/curios-neoforge-9.5.1%2B1.21.1.jar",
+      "sha256": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
+    },
+    {
+      "nombre": "cwb-5.0.0+1.21.0.neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/cwb-5.0.0%2B1.21.0.neoforge.jar",
+      "sha256": "6c687b0415202f054724576cc64e6618cff784f0eb8d98a480286f3de37b7557"
+    },
+    {
+      "nombre": "diegesis-neoforge-1.21.1-1.0.0-beta.7.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/diegesis-neoforge-1.21.1-1.0.0-beta.7.jar",
+      "sha256": "b1dd47b420115f39da2264093e90bb0dae3bef91589f80fe9904138268861544"
+    },
+    {
+      "nombre": "diorama-0.5.0+neoforge-1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/diorama-0.5.0%2Bneoforge-1.21.1.jar",
+      "sha256": "d9c5f4e2b6bede8918b7c0713bf9b42c286188f01e9e43e53d076acb0941d927"
+    },
+    {
+      "nombre": "displaydelight-1.7.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/displaydelight-1.7.0.jar",
+      "sha256": "4a77575139aa2fd1e1887243461e4f5cf1a532ac0a3a4d3a80c469d07a6df55c"
+    },
+    {
+      "nombre": "dragonlib-3.0.29+mc1.21.1-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/dragonlib-3.0.29%2Bmc1.21.1-neoforge.jar",
+      "sha256": "33a81190f76c9cbacced6c22685e4ccc3a025940c41d3abc6d29f4a558915493"
+    },
+    {
+      "nombre": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+      "sha256": "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e"
+    },
+    {
+      "nombre": "embrace-0.1.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/embrace-0.1.0.jar",
+      "sha256": "90f28dc3a1dcfc71d69914260576895ebf4427176ec43b16757eb8b15e41c4cf"
+    },
+    {
+      "nombre": "emf_compat_core_neoforge_1.21.1_2.4.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/emf_compat_core_neoforge_1.21.1_2.4.0.jar",
+      "sha256": "2a05e77ca5cc9eaae93aca56983edc4b5eec6db6dfb0f6bf3cd04f4b83dc0572"
+    },
+    {
+      "nombre": "entity_model_features-3.3.12-1.21-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/entity_model_features-3.3.12-1.21-neoforge.jar",
+      "sha256": "3ba0bf7b487660920d12cc0ff6cb5de1763f024a080fe0cd7d64e1c8e0f7f190"
+    },
+    {
+      "nombre": "entity_texture_features-7.2.6-1.21-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/entity_texture_features-7.2.6-1.21-neoforge.jar",
+      "sha256": "b47173468febc21bb565af19a82bcd2f851e34ecb333660cdc48a8c37c27c1cd"
+    },
+    {
+      "nombre": "entityculling-neoforge-1.11.3-mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/entityculling-neoforge-1.11.3-mc1.21.1.jar",
+      "sha256": "fa73ac70a3766568203b730a1573b4b54d88fb48dff4a33d8c4a80be9b8d17d5"
+    },
+    {
+      "nombre": "EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
+      "sha256": "6780825619cdf9b9c9cd650735d15ca8f504329f4e0bf05d6926af942ada2315"
+    },
+    {
+      "nombre": "esquissemod-0.4.1-1.21.1-21.1.230.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/esquissemod-0.4.1-1.21.1-21.1.230.jar",
+      "sha256": "6e491a9a8296ab8005c8c0bd8119f5a38cb17baa723d12a21bb2ed68429cfc1e"
+    },
+    {
+      "nombre": "exposure_expanded-neoforge-1.0.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/exposure_expanded-neoforge-1.0.1.jar",
+      "sha256": "e56f4e93fe48e97cd37c0e63c82622b8fe75c1f272ac033ec2f3e3cbb8ba391d"
+    },
+    {
+      "nombre": "exposure_polaroid-neoforge-1.21.1-1.1.6.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/exposure_polaroid-neoforge-1.21.1-1.1.6.jar",
+      "sha256": "a39485de154de47422671b763677814bfe09227214775c78a0052e5b22b30e61"
+    },
+    {
+      "nombre": "exposure-neoforge-1.21.1-1.9.19.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/exposure-neoforge-1.21.1-1.9.19.jar",
+      "sha256": "c3579a314f77a9368c8312a1ace1dc8d510590869f7589b8ab3df24c42adca2f"
+    },
+    {
+      "nombre": "exposure-space-neoforge-1.4.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/exposure-space-neoforge-1.4.0.jar",
+      "sha256": "5d9de1668f4250d2939318eaeeac471b0599c574150290ff8ab141b10e493205"
+    },
+    {
+      "nombre": "farmers_croptopia-1.21.1-3.2.4.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/farmers_croptopia-1.21.1-3.2.4.jar",
+      "sha256": "2fa0c1cd8468d1ef9986840de073eb5cac6d864f539112a2ca43f3f8c8409eed"
+    },
+    {
+      "nombre": "FarmersDelight-1.21.1-1.3.4.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
+    },
+    {
+      "nombre": "faunaengine-1.1-1.21.1-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/faunaengine-1.1-1.21.1-neoforge.jar",
+      "sha256": "873fe3b958dd761a3bebad495bc1f8c5c6839ab016fde54925bb3a83f04eb276"
+    },
+    {
+      "nombre": "ferritecore-7.0.3-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/ferritecore-7.0.3-neoforge.jar",
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
+    },
+    {
+      "nombre": "fism+1.21.1-neoforge-1.0.5.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/fism%2B1.21.1-neoforge-1.0.5.jar",
+      "sha256": "c06bf21919ecde60b8b4f001cae7bf4bd087c4384e6b217109d77dd5575b3491"
+    },
+    {
+      "nombre": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar",
+      "sha256": "bcbb5d8479032690d53debfcf61c0477080ff6d1d4dae9a9a85122b47377646a"
+    },
+    {
+      "nombre": "FramedBlocks-10.6.3.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/FramedBlocks-10.6.3.jar",
+      "sha256": "4c2d7de3bee56eb2d0e4e336734c7fc15fcbeb4f20cfc320e747722386f61b66"
+    },
+    {
+      "nombre": "framework-neoforge-1.21.1-0.13.11.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/framework-neoforge-1.21.1-0.13.11.jar",
+      "sha256": "429ea90a162d7c25c1463ee60979e4d7b1ddb525d9384a3a2a2f45d70bda03f5"
+    },
+    {
+      "nombre": "ftt-1.21.1-1.0.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/ftt-1.21.1-1.0.0.jar",
+      "sha256": "66b26688b1d16dca480822d1d3060df1b9b5ada2d78ed1ede750575e24417950"
+    },
+    {
+      "nombre": "fusion-1.3.16-neoforge-mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/fusion-1.3.16-neoforge-mc1.21.1.jar",
+      "sha256": "29920a6838f4f942947d208349480d7f5737f9fac6411c6eac5f3e824a438048"
+    },
+    {
+      "nombre": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+      "sha256": "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5"
+    },
+    {
+      "nombre": "gbf-1.21.1-1.0.2.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/gbf-1.21.1-1.0.2.jar",
+      "sha256": "48984167d9e0b3c8608497dc1a09a26b1fa26e8297b0f9e6ad065e5513a776a1"
+    },
+    {
+      "nombre": "geckolib-neoforge-1.21.1-4.9.3.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/geckolib-neoforge-1.21.1-4.9.3.jar",
+      "sha256": "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47"
+    },
+    {
+      "nombre": "handson_delight-neoforge-1.21.1-1.3.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/handson_delight-neoforge-1.21.1-1.3.0.jar",
+      "sha256": "18d586d964bd4b7bb7e37f9b0bbfae1dff34eca8cd4ae10980d57b5e51adaba2"
+    },
+    {
+      "nombre": "icys-better-horses-2.1.8-neo-1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/icys-better-horses-2.1.8-neo-1.21.1.jar",
+      "sha256": "64e3cddbe34a6a4d5c2c95da31e169f02e9b896de1623069fc90da4542aec687"
+    },
+    {
+      "nombre": "Immersive Vehicles-1.21.1-24.0.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Immersive%20Vehicles-1.21.1-24.0.0.jar",
+      "sha256": "1d2f7512604636265703b29fdf13d7f8ef2323694b6435f4392973da6e78d251"
+    },
+    {
+      "nombre": "immersive_furniture-neoforge-0.3.4+1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/immersive_furniture-neoforge-0.3.4%2B1.21.1.jar",
+      "sha256": "0cf459341589742c0dd19116195af2dab865c885c9e8c35a7a9ac49213a72f5f"
+    },
+    {
+      "nombre": "immersive_paintings-neoforge-1.21.1-0.8.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/immersive_paintings-neoforge-1.21.1-0.8.0.jar",
+      "sha256": "baf3ecd72d45baebd8f19b82a3b78363190d3b7bd9505cb6d59628ef7e49e4c9"
+    },
+    {
+      "nombre": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
+    },
+    {
+      "nombre": "ivrenderfix-neoforge-1.21.1-1.0.0-visible.9.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/ivrenderfix-neoforge-1.21.1-1.0.0-visible.9.jar",
+      "sha256": "b826c261c66f0d5bdd24c3d57e4ef7d686ce37a66baedaea41c3fe216f8f739e"
+    },
+    {
+      "nombre": "jei-1.21.1-neoforge-19.70.0.469.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/jei-1.21.1-neoforge-19.70.0.469.jar",
+      "sha256": "9ab82d9bdbc8d9a08b80bc2023e1d886f6335b92f937d3afac878c9ea995dc33"
+    },
+    {
+      "nombre": "kaleidoscope_doll_workshop-1.0.5-neoforge+mc1.21.1.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/kaleidoscope_doll_workshop-1.0.5-neoforge%2Bmc1.21.1.jar",
+      "sha256": "ec9f37e6b1a35116324f444b28c36d2c82519e2887f3760e1daa2f9992508ac4"
+    },
+    {
+      "nombre": "kaleidoscope_ImmersiveEating-neoforge1.21.1-1.5.5.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/kaleidoscope_ImmersiveEating-neoforge1.21.1-1.5.5.jar",
+      "sha256": "b6cb46f4da33054771f8a4ec04f61f02b96be5753237c3fe64ed3639c26d955d"
+    },
+    {
+      "nombre": "1.21.1-NeoForge-Belroft-Motors-Mk-15-5.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/1.21.1-NeoForge-Belroft-Motors-Mk-15-5.jar",
+      "sha256": "306392f29c2bc9fdeda475c9ac87586ba7b34dbfae825b97b0a929bcc565b36a"
+    },
+    {
+      "nombre": "adorablehamsterpets-3.7.0-1.21.1+neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/adorablehamsterpets-3.7.0-1.21.1%2Bneoforge.jar",
+      "sha256": "ff4baffe9fb285048cad2155225012836bd9b70a9910921e611c08b38e64ba4c"
+    },
+    {
+      "nombre": "architectury-13.0.11-neoforge.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/architectury-13.0.11-neoforge.jar",
+      "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb"
+    },
+    {
+      "nombre": "athena-neoforge-1.21.1-4.0.6.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/athena-neoforge-1.21.1-4.0.6.jar",
+      "sha256": "43699885bbce3343916d4c5c4940cf0e3f9f6f02fdeb46e8655e121b42282ec5"
+    },
+    {
+      "nombre": "azurelib-neo-1.21.1-3.2.0.jar",
+      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/azurelib-neo-1.21.1-3.2.0.jar",
+      "sha256": "d69f362748803c43541a0d78683bcbb17b9051eeb026ba4ea06a19a7db54daa9"
     }
   ],
   "resourcepacks": [],
