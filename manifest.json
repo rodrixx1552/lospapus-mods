@@ -1,13 +1,8 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.265",
-  "updated_at": "2026-11-29T22:33:11.364Z",
+  "updated_at": "2026-11-29T22:33:18.034Z",
   "mods": [
-    {
-      "nombre": "kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
-      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/kaleidoscopetavern-1.2.0-neoforge%2Bmc1.21.1.jar",
-      "sha256": "03f35e1e614953b22cd1f5e34345613f3a6a283bf1b1c99659b57d58970edeff"
-    },
     {
       "nombre": "kirrisarcade-neoforge-1.21.1-1.1.0.jar",
       "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/kirrisarcade-neoforge-1.21.1-1.1.0.jar",
