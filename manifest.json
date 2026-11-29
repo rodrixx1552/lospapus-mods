@@ -1,13 +1,8 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.265",
-  "updated_at": "2026-11-29T22:33:23.515Z",
+  "updated_at": "2026-11-29T22:33:35.692Z",
   "mods": [
-    {
-      "nombre": "Kiwi-1.21.1-NeoForge-15.8.7.jar",
-      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Kiwi-1.21.1-NeoForge-15.8.7.jar",
-      "sha256": "f1222ac3773b2814d40ee6e77129bb27a29d82ec76d7a878ba23d3f5f9f8a392"
-    },
     {
       "nombre": "kuronomy-4.1.1-neoforge-1.21.1.jar",
       "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/kuronomy-4.1.1-neoforge-1.21.1.jar",
