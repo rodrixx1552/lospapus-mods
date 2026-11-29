@@ -1,13 +1,8 @@
 {
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.265",
-  "updated_at": "2026-11-29T22:33:18.034Z",
+  "updated_at": "2026-11-29T22:33:23.515Z",
   "mods": [
-    {
-      "nombre": "kirrisarcade-neoforge-1.21.1-1.1.0.jar",
-      "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/kirrisarcade-neoforge-1.21.1-1.1.0.jar",
-      "sha256": "31f135e56a9de8a0af298e9a89572fd491a8af98ede7d97cc1ef29ad1059d9f7"
-    },
     {
       "nombre": "Kiwi-1.21.1-NeoForge-15.8.7.jar",
       "url_descarga": "https://raw.githubusercontent.com/rodrixx1552/lospapus-mods/main/mods/Kiwi-1.21.1-NeoForge-15.8.7.jar",
